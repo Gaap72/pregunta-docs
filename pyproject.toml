@@ -1,0 +1,18 @@
+[project]
+name = "pregunta-docs"
+version = "0.1.0"
+description = "Pregúntale a tus documentos: RAG con citas usando la API de Claude, más un servidor MCP."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Genaro Aurelio Antonio Pacheco" }]
+dependencies = ["anthropic>=2.16", "mcp>=2.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+pregunta-docs = "pregunta_docs.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
